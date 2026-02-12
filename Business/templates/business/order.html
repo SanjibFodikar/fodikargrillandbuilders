@@ -1,0 +1,302 @@
+{% extends 'business/base.html' %}
+{% load static %}
+
+{% block title %}Price List | My Site{% endblock %}
+
+{% block content %}
+
+<!-- Header -->
+<div class="headerContainer container-fluid">
+    <div class="container">
+        <div class="row">
+            <div class="header-bar">
+                <h2>BUILDING MATERIAL AND GRILL RATE CHART</h2>
+                <p>Fadikar Grill & Builders</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Grill Order Section -->
+<div class="order container-fluid py-5 ">
+    <div class="container">
+
+        <div class="row mb-4">
+            <div class="col-12 text-center text-white">
+                <h3 class="fw-bold">Grill Prices</h3>
+                <p class="mb-0">গ্রিলের মূল্য তালিকা</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            {% for price in prices %}
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grill-card">
+                    <div class="grill-card-header">
+                        {{ price.name }}
+                    </div>
+                    <div class="grill-card-body">
+                        <span class="price">{{ price.price }}</span>
+                        
+                    </div>
+                </div>
+            </div>
+            {% empty %}
+            <div class="col-12 text-center text-white">
+                <p>No price data available</p>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Grill Notice -->
+        <div class="notisForGRill mt-5">
+            <h5>
+                নোট: গ্রিল, গেট, রেলিং ও অন্যান্য ফ্যাব্রিকেশন কাজের জন্য আমরা সরাসরি অনলাইন অর্ডার গ্রহণ করি না।
+                অনুগ্রহ করে ফোন কল অথবা WhatsApp এর মাধ্যমে আমাদের সাথে যোগাযোগ করুন।
+            </h5>
+            <h5>
+                Note: We do not accept direct online orders for grills, gates, railings, and fabrication works.
+                Please contact us via phone call or WhatsApp.
+            </h5>
+        </div>
+
+    </div>
+</div>
+
+<!-- Builders Material Section -->
+<div class="BuildersOrder container-fluid over">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12 text-center text-dark">
+                <h3 class="fw-bold">Building Material Prices</h3>
+                <p class="mb-0 fw-bold">নির্মাণ সামগ্রীর মূল্য তালিকা</p>
+            </div>
+        </div>
+        <div class="row g-4">
+
+            <!-- Cement -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title cement">CEMENT</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'cement' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.type_or_size }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TMT -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title tmtbar">TMT BAR</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'tmt' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.type_or_size }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- SAND -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title sand">SAND / বালি</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'sand' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- CHIPS -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title sand">STONE CHIPS / স্টোন চিপস</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'chips' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.type_or_size }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- BRICKS -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title bricks">BRICKS / ইট</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'brick' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.type_or_size }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <!-- CHEMICAL -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card rate-card">
+                    <div class="card-title chemical">CONSTRUCTION CHEMICAL / কনস্ট্রাকশন কেমিক্যাল</div>
+                    <div class="p-3">
+                        <table class="table table-bordered">
+                            <tr>
+                                <th>Brand</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Rate</th>
+                            </tr>
+                            {% for materials in material %}
+                            {% if materials.category == 'chemical' %}
+                            <tr>
+                                <td>{{ materials.name }}</td>
+                                <td>{{ materials.type_or_size }}</td>
+                                <td>{{ materials.unit }}</td>
+                                <td>{{ materials.rate }}</td>
+                            </tr>
+                            {% endif %}
+                            {% endfor %}
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="row g-4 mt-3">
+    <div class="col-12">
+        <h2 style="
+            background-color:#fff3cd;
+            color:#856404;
+            padding:15px 20px;
+            border-left:6px solid #ffc107;
+            border-radius:6px;
+            font-size:18px;
+            line-height:1.6;
+        ">
+            <strong>নোটিস:</strong><br>
+            উল্লেখিত সকল পণ্যের মূল্য বাজার পরিস্থিতির কারণে সময়ে সময়ে পরিবর্তিত হতে পারে।
+            চূড়ান্ত অর্ডারের আগে ফোন কলের মাধ্যমে বর্তমান মূল্য নিশ্চিত করে নিন।
+            <br>
+            📞 কল করুন: <strong>9800972832</strong>
+            <br><br>
+
+            <strong>Notice:</strong><br>
+            Please note that the prices of all listed products may change from time to time due to market conditions.
+            Kindly confirm the current price through a phone call before placing the final order.
+            <br>
+            📞 Call: <strong>9800972832</strong>
+        </h2>
+    </div>
+</div>
+
+
+    </div>
+</div>
+<!-- special offer section start -->
+<section class="special-offer container-fluid py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-12 text-center offer-box">
+        <h3 class="fw-bold mb-3">🎉 বিশেষ সুবিধা 🎉</h3>
+        <p class="mb-2">
+          আমাদের দোকান থেকে <strong>রড ও সিমেন্ট</strong> কিনলে
+          <span class="highlight">কম ভাড়ায়</span> আপনার ঠিকানায় পৌঁছে দেওয়ার ব্যবস্থা আছে।
+        </p>
+        <p class="mb-0">
+          এছাড়া <span class="highlight-price">₹50,000/- টাকার উপরে ফুল ক্যাশ পেমেন্টে</span>
+          যেকোনো পণ্য কিনলে, ক্রেতাদের জন্য
+          <strong>ছোট উপহারের বিশেষ ব্যবস্থা রয়েছে</strong> 🎁
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="special-offer container-fluid py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-12 text-center offer-box">
+        <h3 class="fw-bold mb-3">🎉 Special Offer 🎉</h3>
+        <p class="mb-2">
+          Purchase <strong>Iron Rods and Cement</strong> from our store and enjoy
+          <span class="highlight">low-cost delivery</span> to your location.
+        </p>
+        <p class="mb-0">
+          Additionally, on <span class="highlight-price">full cash payment above ₹50,000/-</span>,
+          customers will receive a <strong>small complimentary gift</strong> 🎁.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- special offer section end -->
+{% endblock %}

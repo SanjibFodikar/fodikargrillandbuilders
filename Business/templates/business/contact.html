@@ -1,0 +1,109 @@
+{% extends 'business/base.html' %}
+{% load static %}
+
+{% block title %}Contact | Fadikar Grill & Builders{% endblock %}
+
+{% block content %}
+
+<!-- ================= Contact Section Start ================= -->
+<section class="container-fluid contact py-5">
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="row mb-4">
+            <div class="col-12 text-center text-white">
+                <h3>Contact</h3>
+                <h4>আমাদের সাথে যোগাযোগ করুন</h4>
+            </div>
+        </div>
+
+        <div class="row gy-4">
+
+            <!-- LEFT SIDE -->
+            <div class="col-lg-6">
+
+                <!-- Contact Info -->
+                <div class="row gy-3 mb-4">
+                    {% for i in contactOptiondata %}
+                    <div class="col-12">
+                        <div class="ecv d-flex ">
+                            <div class="iconBox ">
+                                <i class="{{ i.contactIcon }}"></i>
+                            </div>
+                            <div class="iconText">
+                                <h5>{{ i.contactHeading }}</h5>
+                                <h6>{{ i.contactTitle }}</h6>
+                                <p>{{ i.contactResponse }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Message Success -->
+                {% if d %}
+                <div class="alert alert-success text-center">
+                    {{ d }}
+                </div>
+                {% endif %}
+
+                <!-- Contact Form -->
+                <div class="card shadow-sm p-4">
+                    <h4 class="text-center mb-3">
+                        আমাদের বার্তা পাঠান <br>
+                        <small>Message Us</small>
+                    </h4>
+
+                    <form method="post" class="contactFormvalid">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary px-4">
+                                <i class="bi bi-send"></i> Submit
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Call & WhatsApp -->
+                <div class="text-center mt-4 ">
+                    <a href="tel:8670575329" class="btn btn-primary btn-lg mb-3">
+                        📞 এখনই কল করুন
+                    </a>
+
+                    <a href="https://wa.me/918670575329" class="btn btn-success btn-lg mb-3">
+                        💬 WhatsApp করুন
+                    </a>
+                </div>
+
+                <!-- Price Notice -->
+                <div class="alert alert-warning mt-4">
+                    গ্রাহকের অর্ডারের ধরন অনুযায়ী মূল্য নির্ধারণ করা হয়।
+                    চূড়ান্ত মূল্য ফোনে আলোচনার মাধ্যমে জানানো হবে।
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE MAP -->
+            <div class="col-lg-6">
+                <div class="map shadow-sm">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3689.3694580518086!2d87.9029912113154!3d22.377425340009477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02977deb840c71%3A0xd4cc369dce537e41!2sFadikar%20Grill%20and%20Builders!5e0!3m2!1sen!2sin!4v1770286945042!5m2!1sen!2sin"
+                        width="100%"
+                        height="420"
+                        style="border:0;"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- ================= Contact Section End ================= -->
+
+{% endblock %}

@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+/* first Section start */
+.firstSection{
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: #01020e;
+    margin-top: 95px;
+}
+.firstSection .welcomenote{
+    color: #ffffff;
+}
+.firstSection .viewmywork{
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+/* first section end */
+/* Special Offer Section */
+/* Special Offer Section */
+.special-offer {
+  background: linear-gradient(
+    135deg,
+    #0d1b2a,   /* deep navy */
+    #1b263b,   /* dark blue */
+    #274c77    /* steel blue */
+  );
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.offer-box {
+  background-color: #ffffff;
+   border-radius: 16px;
+  padding: 35px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 2px dashed #ff9800;
+  max-width: 100%;
+}
+
+.offer-box h3 {
+  color: #0d47a1;
+}
+
+.offer-box p {
+  color: #222222;
+}
+
+
+/* Highlight styles */
+.highlight {
+  color: #ffffff;
+  background: #ff9800;
+  padding: 4px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.highlight-price {
+  color: #ffffff;
+  background: #d32f2f;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* ================= MOBILE FIX ================= */
+@media (max-width: 575px) {
+  .offer-box {
+    padding: 20px 16px;
+  }
+
+  .offer-box h3 {
+    font-size: 1.4rem;
+  }
+
+  .offer-box p {
+    font-size: 1rem;
+  }
+
+  .highlight,
+  .highlight-price {
+    margin-top: 6px;
+  }
+}
+
+/* ================= TABLET FIX ================= */
+@media (min-width: 576px) and (max-width: 991px) {
+  .offer-box {
+    padding: 28px 25px;
+  }
+
+  .offer-box h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* special offer section end */
+/* service section start */
+.service {
+  padding: 60px 0;
+  background: #f9f9f9;
+}
+.service p{
+  color: #000;
+  font-weight: bold;
+}
+.service h4 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #01020e;
+}
+.service h5{
+  color: #141E2B;
+  font-weight: bold;
+}
+/* Swiper slide */
+.product-swiper-slide {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+.product-swiper-slide{
+    box-sizing: border-box;
+    padding: 10px;
+    border: 2px solid #000;
+}
+.product-swiper-slide:hover {
+  transform: translateY(-8px);
+}
+.productImage{
+    text-align: center;
+    background-color: #141E2B;
+    box-sizing: border-box;
+    padding: 10px;
+}
+.product-swiper{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    
+}
+/* Image */
+.productImage img {
+  width: 95%;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: auto;
+  border: 2px solid #ffffff;
+}
+
+/* Description */
+.productDesc {
+  padding: 15px;
+  text-align: center;
+}
+
+.productDesc p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+/* Swiper buttons */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #000;
+}
+
+.swiper-pagination-bullet {
+  background: #000;
+}
+/* service section end */
+
+/* our works section start */
+
+.ourworks{
+  background-color: #01020e;
+  box-sizing: border-box;
+  padding: 30px;
+}
+.ourworks p{
+  color: #ffffff;
+}
+.ourworks h2{
+  color: #ffffff;
+}
+.gallery-card img{
+  height: 300px;
+}
+.description p{
+   color: #000;
+}
+.gallery-card .cardGallery  {
+  background-color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    height: 100%;
+}
+
+/* Hover effect */
+.gallery-card .cardGallery:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+/* Image zoom on hover */
+.gallery-card .cardGallery:hover img {
+    transform: scale(1.08);
+}
+
+
+.gallery-card .cardGallery :hover img {
+    transform: scale(1.08);
+}
+
+/* Card body animation */
+.gallery-card .card-body {
+    transition: background 0.3s ease;
+}
+
+.gallery-card .cardGallery:hover .card-body {
+    background: #f8f9fa;
+}
+
+.gallery-card .btn {
+    transition: all 0.3s ease;
+}
+
+.gallery-card .cardGallery:hover .btn {
+    background-color: #0d6efd;
+    transform: scale(1.05);
+}
+
+/* our works section end */
+
+
+
+@media screen and (max-width: 550px) {
+ .productImage img {
+  width: 100%;
+  height: 340px;
+  border: 2px solid #ffffff;
+  border-radius: 0px;
+}  
+.gallery-card{
+  width: 100%;
+}
+.ourworks{
+  padding: 10px;
+}
+}
+@media screen and (max-width: 1000px){
+    .firstSection{
+      margin-top: 60px;
+    } 
+}

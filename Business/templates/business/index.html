@@ -1,0 +1,218 @@
+{% extends 'business/base.html' %}
+{% load static %}
+
+{% block title %}Home | My Site{% endblock %}
+
+{% block content %}
+
+<!-- first section start -->
+<section class="firstSection container-fluid">
+   <div class="container">
+     <div class="row">
+        <div class="col-lg-3"></div>
+        <div class="col-12 col-lg-6">
+            <div class="text-center welcomenote">
+                <h2>স্বাগতম Fadikar Grill & Builders-এ</h2>
+                <h3>Proprietor : শ্যামল ফদিকার</h3>
+                <p>
+                  আমরা অভিজ্ঞতার সাথে তৈরি করি মজবুত গ্রিল, গেট এবং উন্নতমানের কনস্ট্রাকশন কাজ।
+                  নির্ভরযোগ্য কাজ, উন্নত ম্যাটেরিয়াল এবং সময়মতো ডেলিভারি—এই তিনটাই আমাদের অঙ্গীকার।
+                </p>
+            </div>
+        </div>
+        <div class="col-lg-3"></div>
+     </div>
+     <div class="row">
+        <div class="col-12 text-center">
+            <button class="viewmywork">
+               <span>আমাদের কাজ দেখুন</span>
+            </button>
+        </div>
+     </div>
+   </div>
+</section>
+<!-- first section end -->
+
+
+<!-- our services section start -->
+<section class="service container-fluid" id="services">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12 text-center">
+        <h4>আমাদের সার্ভিস</h4>
+        <h2>" আপনার স্বপ্নের গ্রিল ও নির্মাণ কাজের বিশ্বস্ত ঠিকানা "</h2>
+        <p>
+          আমরা উন্নত মানের গ্রিল নির্মাণ ও বিল্ডিং ম্যাটেরিয়াল সাপ্লাই পরিষেবা প্রদান করে থাকি।
+          আমাদের লক্ষ্য হলো গ্রাহকদের জন্য মজবুত, নিরাপদ ও দীর্ঘস্থায়ী নির্মাণ সমাধান নিশ্চিত করা।
+        </p>
+        <p>
+          আমাদের অভিজ্ঞ টিম আধুনিক ডিজাইন ও উন্নত প্রযুক্তি ব্যবহার করে জানালার গ্রিল, দরজার গ্রিল,
+          ব্যালকনি গ্রিল, স্টিল গ্রিল এবং অন্যান্য লোহার কাজ নিখুঁতভাবে সম্পন্ন করে।
+        </p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-12">
+        <div class="swiper product-swiper">
+          <div class="swiper-wrapper">
+            {% for i in productData %}
+            <div class="swiper-slide product-swiper-slide">
+              <div class="productImage">
+                <img src="{{ i.service_image }}" alt="service">
+              </div>
+              <div class="productDesc">
+                <p>{{ i.service_title }}</p>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- our services section end -->
+
+
+<!-- special offer section start -->
+<section class="special-offer container-fluid py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-12 text-center offer-box">
+        <h3 class="fw-bold mb-3">🎉 বিশেষ সুবিধা 🎉</h3>
+        <p class="mb-2">
+          আমাদের দোকান থেকে <strong>রড ও সিমেন্ট</strong> কিনলে
+          <span class="highlight">কম ভাড়ায়</span> আপনার ঠিকানায় পৌঁছে দেওয়ার ব্যবস্থা আছে।
+        </p>
+        <p class="mb-0">
+          এছাড়া <span class="highlight-price">₹50,000/- টাকার উপরে ফুল ক্যাশ পেমেন্টে</span>
+          যেকোনো পণ্য কিনলে, ক্রেতাদের জন্য
+          <strong>ছোট উপহারের বিশেষ ব্যবস্থা রয়েছে</strong> 🎁
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="special-offer container-fluid py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10 col-12 text-center offer-box">
+        <h3 class="fw-bold mb-3">🎉 Special Offer 🎉</h3>
+        <p class="mb-2">
+          Purchase <strong>Iron Rods and Cement</strong> from our store and enjoy
+          <span class="highlight">low-cost delivery</span> to your location.
+        </p>
+        <p class="mb-0">
+          Additionally, on <span class="highlight-price">full cash payment above ₹50,000/-</span>,
+          customers will receive a <strong>small complimentary gift</strong> 🎁.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- special offer section end -->
+
+
+<!-- our works section start -->
+<section class="ourworks container-fluid" id="ourworks">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12 text-center">
+        <h2>আমাদের কাজ</h2>
+        <p>আমাদের তৈরি কিছু গ্রিল ও কনস্ট্রাকশন কাজ</p>
+
+        <div class="text-center mb-4">
+          <button class="btn btn-primary m-1" onclick="filterItems('all')">All</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('window')">Window Grill</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('gate')">Gate</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('balcony')">Balcony</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('stair')">Stair Railing</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('temple')">Temple Steel Work</button>
+          <button class="btn btn-outline-primary m-1" onclick="filterItems('custom')">Custom Design</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row gy-3">
+      {% for item in items %}
+      <div class="col-lg-3 col-md-6 col-12 gallery-card" data-category="{{ item.category }}">
+        <div class="cardGallery shadow-sm">
+          <img src="{{ item.image.url }}" class="card-img-top" alt="{{ item.title }}">
+          <div class="card-body text-center">
+            <h5 class="card-title text-dark">{{ item.title }}</h5>
+
+            {% if item.price_category %}
+              <p class="text-primary fw-bold">{{ item.price_category.price }}</p>
+            {% else %}
+              <p class="text-muted">Price on request</p>
+            {% endif %}
+
+            <div class="description">
+              {{ item.description|safe }}
+            </div>
+
+            <a href="/business/contact" class="btn btn-primary btn-sm mt-2">
+              যোগাযোগ করুন
+            </a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+  </div>
+</section>
+<!-- our works section end -->
+
+{% endblock %}
+
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script>
+function filterItems(category){
+  let cards = document.querySelectorAll('.gallery-card');
+  cards.forEach(card => {
+    card.style.display =
+      (category === 'all' || card.dataset.category === category)
+      ? 'block' : 'none';
+  });
+}
+</script>
+
+<script>
+var swiper = new Swiper(".product-swiper", {
+  slidesPerView: 4,
+  spaceBetween: 20,
+  loop: true,
+  autoplay: {
+    delay: 2500,
+    disableOnInteraction: false,
+  },
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+  breakpoints: {
+    0: { slidesPerView: 1 },
+    576: { slidesPerView: 2 },
+    992: { slidesPerView: 3 },
+    1200: { slidesPerView: 4 },
+  },
+});
+</script>
+{% endblock %}

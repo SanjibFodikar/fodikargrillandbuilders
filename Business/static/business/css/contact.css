@@ -1,0 +1,190 @@
+/* ================= CONTACT SECTION ================= */
+
+.contact{
+    margin-top: 95px;
+    padding: 30px;
+    background-color: #05071e;
+    box-sizing: border-box;
+}
+
+/* ================= CONTACT INFO CARDS ================= */
+
+.ecv{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: #131428;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.iconBox{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #181836;
+    color: #6f6aff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconBox i{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.iconText h5{
+    color: #ffffff;
+    margin-bottom: 3px;
+}
+
+.iconText h6{
+    color: #ffffffc5;
+    margin-bottom: 3px;
+}
+
+.iconText p{
+    color: #ffffffa4;
+    margin-bottom: 0;
+}
+
+/* ================= CONTACT FORM ================= */
+
+.contact form{
+    background-color: #131428;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+/* Headings */
+.contact form h2,
+.contact form h4{
+    color: #ffffff;
+}
+
+/* Labels */
+.contact form label{
+    color: #ffffff;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+/* ================= INPUT / TEXTAREA / SELECT ================= */
+
+.contact form .form-control{
+    background-color: #0f1129 !important;   /* solid dark bg */
+    color: #ffffff !important;              /* typed text */
+    border: 2px solid #4440a5 !important;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 15px;
+}
+
+/* Placeholder */
+.contact form .form-control::placeholder{
+    color: #cfcfff !important;
+    opacity: 1;
+}
+
+/* Focus */
+.contact form .form-control:focus{
+    background-color: #0f1129 !important;
+    color: #ffffff !important;
+    border-color: #6f6aff !important;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(111, 106, 255, 0.35);
+}
+
+/* Textarea */
+.contact form textarea.form-control{
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+.contactFormvalid ul.errorlist li {
+    color: #ffffff !important;
+}
+.contact form .button{
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 8px 16px;
+    background-color: #4440a5;
+    color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.contact form .button i{
+    font-size: 16px;
+}
+
+.contact form .button input{
+    background-color: transparent;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+/* ================= MAP ================= */
+
+.map{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.map iframe{
+    width: 100% !important;
+    height: 100% !important;
+    border: 0;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 576px){
+    .contact{
+        padding: 5px;
+       
+    }
+
+    .contact form{
+        padding: 20px;
+    }
+
+    .ecv{
+        flex-direction: column;
+       text-align: center;
+       
+    }
+
+    .iconBox{
+        height: 45px;
+        width: 45px;
+    }
+    
+    /* .map iframe{
+        
+    } */
+}
+
+
+@media (max-width: 1000px){
+   .contact{
+        padding-top: 40px;
+        margin-top: 70px !important;
+    }
+    .map{
+         height: 600px !important;
+         margin-bottom: 10px;
+    }
+}
